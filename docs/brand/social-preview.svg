@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title">
+  <title id="title">Connect Minimal</title>
+  <rect width="1280" height="640" fill="#202327"/>
+  <g transform="translate(780 104) scale(9)" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path stroke="#fa6831" stroke-width="4.5" d="M19.5 10H18a14 14 0 0 0 0 28h1.5M28.5 10H30a14 14 0 0 1 0 28h-1.5M17 24h14"/>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#f1f3f5">
+    <text x="83" y="262" font-size="130" letter-spacing="-4" font-weight="bold">Connect</text>
+    <text x="80" y="389" font-size="130" letter-spacing="-4">Minimal</text>
+    <text x="88" y="496" fill="#bdc0c4" font-size="35" letter-spacing="-0.6">Extensions for Prusa Connect Local</text>
+  </g>
+</svg>

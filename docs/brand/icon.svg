@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-5 -5 58 58" role="img" aria-labelledby="title">
+  <title id="title">Connect Minimal</title>
+  <rect x="-5" y="-5" width="58" height="58" fill="#202327"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#fa6831" stroke-width="4.5" d="M19.5 10H18a14 14 0 0 0 0 28h1.5M28.5 10H30a14 14 0 0 1 0 28h-1.5M17 24h14"/>
+  </g>
+</svg>
