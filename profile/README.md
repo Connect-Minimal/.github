@@ -13,3 +13,7 @@ Turn your printer’s smart plug on or off from the printer card or page. You ca
 ### <img src="https://raw.githubusercontent.com/Connect-Minimal/spoolman-materials/main/docs/brand/icon.png" alt="" width="24" align="absmiddle"> [Minimal Spoolman Materials](https://github.com/Connect-Minimal/spoolman-materials)
 
 Choose a spool for each tool or let your printer read its OpenPrintTag. Spoolman balances update as you print. Open Jobs to correct a spool mid-print or Spools to assign filament used between prints.
+
+### <img src="https://raw.githubusercontent.com/Connect-Minimal/.github/main/docs/brand/timelapse-videos.png" alt="" width="24" align="absmiddle"> [Minimal Timelapse Videos](https://github.com/Connect-Minimal/timelapse-videos)
+
+Watch hours of printing in ten seconds or less. Open the Job to see each new frame and download the finished MP4. The printer follows its normal path, so you can keep your usual slicer profile.
