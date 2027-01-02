@@ -16,4 +16,4 @@ Choose a spool for each tool or let your printer read its OpenPrintTag. Spoolman
 
 ### <img src="https://raw.githubusercontent.com/Connect-Minimal/.github/main/docs/brand/timelapse-videos.png" alt="" width="24" align="absmiddle"> [Minimal Timelapse Videos](https://github.com/Connect-Minimal/timelapse-videos)
 
-Watch hours of printing in ten seconds or less. Open the Job to see each new frame and download the finished MP4. The printer follows its normal path, so you can keep your usual slicer profile.
+Watch hours of printing in 10 seconds or fewer. Open the Job to see each new frame and download the finished video.
